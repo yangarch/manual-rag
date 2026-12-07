@@ -1,0 +1,379 @@
+{
+  "description": "가상 매뉴얼을 기준으로 구성한 검토용 질문과 예상 근거입니다. 실제 모델의 품질 측정 결과가 아닙니다. unanswerable은 요청한 사실이 문서에 없다는 뜻이며 관련 안내 절차는 있을 수 있습니다.",
+  "document": "team_handbook.txt",
+  "cases": [
+    {
+      "id": "S01",
+      "kind": "single",
+      "question": "모니터는 몇 대까지 대여할 수 있나요?",
+      "expected_sections": [
+        "2.1 모니터 대여"
+      ],
+      "expected_facts": [
+        "1명당 최대 2대",
+        "기본 30일"
+      ]
+    },
+    {
+      "id": "S02",
+      "kind": "single",
+      "question": "모니터 연장은 언제 신청해야 하나요?",
+      "expected_sections": [
+        "2.1 모니터 대여"
+      ],
+      "expected_facts": [
+        "만료 3일 전까지",
+        "예약자가 없으면 30일씩 연장"
+      ]
+    },
+    {
+      "id": "S03",
+      "kind": "single",
+      "question": "외부 협력자 계정은 한 번에 얼마나 쓸 수 있나요?",
+      "expected_sections": [
+        "1.3 외부 협력자 접근"
+      ],
+      "expected_facts": [
+        "최대 30일",
+        "연장은 만료 3영업일 전까지"
+      ]
+    },
+    {
+      "id": "S04",
+      "kind": "single",
+      "question": "일반적인 업무 도구 오류를 문의할 때 무엇을 적나요?",
+      "expected_sections": [
+        "1.2 도움 요청"
+      ],
+      "expected_facts": [
+        "사용 도구",
+        "발생 시각",
+        "오류 문구",
+        "재현 순서",
+        "인증키나 비밀번호 제외"
+      ]
+    },
+    {
+      "id": "S05",
+      "kind": "single",
+      "question": "테스트 기기는 한 번에 며칠 예약할 수 있나요?",
+      "expected_sections": [
+        "2.3 테스트 기기 예약"
+      ],
+      "expected_facts": [
+        "최대 7일",
+        "OS 버전과 기기 번호"
+      ]
+    },
+    {
+      "id": "S06",
+      "kind": "single",
+      "question": "분기 교육 지원비는 얼마이며 교육 후 어떤 기록을 남기나요?",
+      "expected_sections": [
+        "3.1 교육 신청"
+      ],
+      "expected_facts": [
+        "분기당 30만원",
+        "종료 후 7일 안에 학습 기록 공유"
+      ]
+    },
+    {
+      "id": "S07",
+      "kind": "single",
+      "question": "도서 배송비도 지원 한도에 포함되나요?",
+      "expected_sections": [
+        "3.2 도서 구입"
+      ],
+      "expected_facts": [
+        "월 5만원",
+        "배송비 포함",
+        "분기 교육비와 별도"
+      ]
+    },
+    {
+      "id": "S08",
+      "kind": "single",
+      "question": "재택근무는 주 몇 회이며 언제까지 신청하나요?",
+      "expected_sections": [
+        "4.2 재택근무 신청"
+      ],
+      "expected_facts": [
+        "주 2회",
+        "전날 16시까지"
+      ]
+    },
+    {
+      "id": "S09",
+      "kind": "single",
+      "question": "계획한 휴가는 며칠 전에 신청해야 하나요?",
+      "expected_sections": [
+        "4.3 휴가 신청"
+      ],
+      "expected_facts": [
+        "3영업일 전",
+        "대체 담당자 기록"
+      ]
+    },
+    {
+      "id": "S10",
+      "kind": "single",
+      "question": "다음 달 5일이 휴일이면 영수증은 언제까지 제출하나요?",
+      "expected_sections": [
+        "5.2 영수증 제출"
+      ],
+      "expected_facts": [
+        "다음 영업일까지"
+      ]
+    },
+    {
+      "id": "S11",
+      "kind": "single",
+      "question": "20만원짜리 단건 구매는 누가 승인하나요?",
+      "expected_sections": [
+        "6.1 구매 요청"
+      ],
+      "expected_facts": [
+        "20만원 이하 팀 담당자",
+        "초과 시 운영 담당자 추가 승인"
+      ]
+    },
+    {
+      "id": "S12",
+      "kind": "single",
+      "question": "견적을 2개 이상 비교해야 하는 구매 금액 기준이 있나요?",
+      "expected_sections": [
+        "6.2 견적과 발주"
+      ],
+      "expected_facts": [
+        "단건 100만원 초과",
+        "단일 견적 사유 확인 가능"
+      ]
+    },
+    {
+      "id": "S13",
+      "kind": "single",
+      "question": "외부 AI 도구에 고객 문의 원문을 넣어도 되나요?",
+      "expected_sections": [
+        "7.3 외부 AI 도구 사용"
+      ],
+      "expected_facts": [
+        "고객 문의 원문 입력 금지",
+        "공개 자료와 개인 정보를 제거한 가상 예제 사용"
+      ]
+    },
+    {
+      "id": "S14",
+      "kind": "single",
+      "question": "회의 기록에는 결정되지 않은 내용도 구분해서 적나요?",
+      "expected_sections": [
+        "8.2 회의 기록"
+      ],
+      "expected_facts": [
+        "결정 사항과 보류 질문 구분",
+        "다음 작업 담당자와 기한"
+      ]
+    },
+    {
+      "id": "S15",
+      "kind": "single",
+      "question": "UI 번역을 요청할 때 어떤 정보를 보내야 하나요?",
+      "expected_sections": [
+        "9.2 UI 번역 요청"
+      ],
+      "expected_facts": [
+        "문자열 ID",
+        "영문 원문",
+        "한국어 보조 설명",
+        "사용 화면",
+        "길이 제한",
+        "영업일 3일 전 등록"
+      ]
+    },
+    {
+      "id": "S16",
+      "kind": "single",
+      "question": "번역 중 원문이 변경되면 새 문자열 ID를 만드나요?",
+      "expected_sections": [
+        "9.4 번역 중 원문 변경"
+      ],
+      "expected_facts": [
+        "원칙적으로 ID 유지",
+        "이전/새 원문 표시",
+        "의미와 용도가 달라진 경우 별도 협의"
+      ]
+    },
+    {
+      "id": "S17",
+      "kind": "single",
+      "question": "일반 배포 후보는 언제까지 등록하나요?",
+      "expected_sections": [
+        "10.1 배포 준비"
+      ],
+      "expected_facts": [
+        "예정일 2영업일 전",
+        "긴급 수정은 별도 절차"
+      ]
+    },
+    {
+      "id": "S18",
+      "kind": "single",
+      "question": "배포 후 오류율이 높아지면 어떤 기준으로 알리나요?",
+      "expected_sections": [
+        "10.5 배포 후 확인과 롤백"
+      ],
+      "expected_facts": [
+        "배포 후 30분 확인",
+        "평소 두 배 이상 5분 지속 또는 핵심 기능 장애",
+        "책임자에게 알린 뒤 롤백 판단"
+      ]
+    },
+    {
+      "id": "S19",
+      "kind": "single",
+      "question": "알림 전송 성공 여부를 모를 때 바로 재전송해도 되나요?",
+      "expected_sections": [
+        "11.2 알림 확인과 중복"
+      ],
+      "expected_facts": [
+        "기존 전송 기록과 채널 확인 후 재시도",
+        "성공 기록이 있으면 재전송하지 않음"
+      ]
+    },
+    {
+      "id": "S20",
+      "kind": "single",
+      "question": "퇴사자는 대여 장비를 언제까지 반납하나요?",
+      "expected_sections": [
+        "12.2 퇴사 인수인계"
+      ],
+      "expected_facts": [
+        "마지막 근무일까지",
+        "일반 프로젝트 종료 5일과 구분"
+      ]
+    },
+    {
+      "id": "M01",
+      "kind": "multi",
+      "question": "컨퍼런스에 가면 참가비와 국내 숙박비는 각각 어떤 기준을 쓰나요?",
+      "expected_sections": [
+        "3.3 컨퍼런스와 발표",
+        "3.1 교육 신청",
+        "5.3 출장 비용"
+      ],
+      "expected_facts": [
+        "참가비는 분기 교육비 30만원 한도에 포함",
+        "국내 숙박 1박 12만원",
+        "교통/숙박과 교육비는 별도"
+      ]
+    },
+    {
+      "id": "M02",
+      "kind": "multi",
+      "question": "노트북을 잃어버렸고 업무 자료가 들어 있어요. 어디에 알려야 하나요?",
+      "expected_sections": [
+        "2.4 장비 분실과 고장",
+        "7.4 보안 사고 신고"
+      ],
+      "expected_facts": [
+        "당일 장비 담당자 신고",
+        "자료 노출 가능성이 있으면 보안 담당자에게 즉시 신고"
+      ]
+    },
+    {
+      "id": "M03",
+      "kind": "multi",
+      "question": "외부 번역 협력자가 프로젝트 폴더를 쓰고 작업을 마쳤을 때 접근은 어떻게 관리하나요?",
+      "expected_sections": [
+        "1.3 외부 협력자 접근",
+        "6.3 협력사 자료 전달"
+      ],
+      "expected_facts": [
+        "내부 담당자 신청",
+        "최대 30일과 폴더 범위 제한",
+        "결과 내부 보관 후 외부 권한 종료"
+      ]
+    },
+    {
+      "id": "M04",
+      "kind": "multi",
+      "question": "일부 언어 화면 검수를 끝내지 못했는데 배포하려면 어떻게 하나요?",
+      "expected_sections": [
+        "9.5 다국어 화면 검수",
+        "10.3 검수 예외 승인"
+      ],
+      "expected_facts": [
+        "미검수 언어 체크리스트 기록",
+        "영향과 후속 계획",
+        "배포 책임자와 기능 소유자 승인",
+        "개인 정보/결제 중복 문제는 배포 보류"
+      ]
+    },
+    {
+      "id": "M05",
+      "kind": "multi",
+      "question": "팀 행사 저녁 비용을 야간 식비로도 신청할 수 있나요?",
+      "expected_sections": [
+        "5.1 식비와 야간 교통비",
+        "5.4 팀 행사 비용"
+      ],
+      "expected_facts": [
+        "같은 식사 중복 신청 불가",
+        "팀 행사 1인 3만원",
+        "야간 식비 1인 1만5천원"
+      ]
+    },
+    {
+      "id": "M06",
+      "kind": "multi",
+      "question": "프로젝트 종료와 퇴사 때 장비 반납 기한이 같은가요?",
+      "expected_sections": [
+        "2.2 장비 반납",
+        "12.2 퇴사 인수인계"
+      ],
+      "expected_facts": [
+        "일반 프로젝트 종료 후 5일 안",
+        "퇴사 시 마지막 근무일까지"
+      ]
+    },
+    {
+      "id": "U01",
+      "kind": "unanswerable",
+      "question": "제 남은 연차는 며칠인가요?",
+      "expected_sections": [],
+      "expected_facts": [
+        "개인별 잔여 일수는 이 문서로 판단 불가",
+        "개인 인사 화면 또는 HR 담당자 확인"
+      ]
+    },
+    {
+      "id": "U02",
+      "kind": "unanswerable",
+      "question": "해외 출장으로 도쿄에 가면 숙박비를 얼마까지 받을 수 있나요?",
+      "expected_sections": [],
+      "expected_facts": [
+        "해외 지역별 금액표 없음",
+        "국내 한도를 해외 한도로 사용하지 않음"
+      ]
+    },
+    {
+      "id": "U03",
+      "kind": "unanswerable",
+      "question": "운영 담당자 이메일 주소를 알려 주세요.",
+      "expected_sections": [],
+      "expected_facts": [
+        "실제 이름과 이메일 주소 없음",
+        "연락처 생성 금지"
+      ]
+    },
+    {
+      "id": "U04",
+      "kind": "unanswerable",
+      "question": "게임 A의 어제 결제 장애는 무엇 때문에 일어났나요?",
+      "expected_sections": [],
+      "expected_facts": [
+        "구체 장애 기록과 원인 없음",
+        "일반 장애 절차로 사건의 원인을 추정하지 않음"
+      ]
+    }
+  ]
+}
