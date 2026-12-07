@@ -1,0 +1,33 @@
+[project]
+name = "manual-rag"
+version = "0.1.0"
+description = "업무 매뉴얼을 검색해 답변과 출처를 제공하는 Q&A API"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.137.1",
+    "uvicorn[standard]==0.49.0",
+    "pydantic==2.13.4",
+    "pydantic-settings==2.14.1",
+    "python-multipart==0.0.32",
+    "pymilvus[milvus_lite]==3.0.0",
+    "milvus-lite==3.0",
+    "numpy==2.4.6",
+    "openai==2.42.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.1.0",
+    "pytest-asyncio==1.4.0",
+    "httpx==0.28.1",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
